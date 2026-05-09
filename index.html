@@ -1,0 +1,384 @@
+<!-- ========================= -->
+<!-- index.html -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Astrido Toyota Bitung</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+  <h1>Astrido Toyota</h1>
+
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <ul id="menu">
+
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#produk" class="nav-link">Produk</a></li>
+    <li><a href="#review" class="nav-link">Review</a></li>
+    <li><a href="#galeri" class="nav-link">Galeri</a></li>
+    <li><a href="#kontak" class="nav-link">Kontak</a></li>
+
+  </ul>
+
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <img id="banner" src="banner1.jpg">
+
+  <div class="overlay">
+
+    <h2>LET'S GO BEYOND</h2>
+
+    <p>
+      Dealer Resmi Toyota Bitung Dengan Pelayanan Premium
+    </p>
+
+    <div class="hero-btns">
+
+      <a href="#produk" class="btn btn-red">
+        Lihat Mobil
+      </a>
+
+      <a href="https://wa.me/62895327715278" class="btn btn-white">
+        Hubungi Sales
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- INFO -->
+<section class="info-box">
+
+  <div class="info-card">
+    <h3>Dealer Resmi</h3>
+    <p>Pelayanan profesional dan terpercaya.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Promo Kredit</h3>
+    <p>DP ringan dan cicilan fleksibel.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Test Drive</h3>
+    <p>Coba langsung kendaraan impian Anda.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Service Toyota</h3>
+    <p>Teknisi resmi dengan sparepart original.</p>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+
+  <div class="about-text">
+
+    <h2>Astrido Toyota Bitung</h2>
+
+    <p>
+      Dealer resmi Toyota dengan layanan modern seperti AUTO2000.
+      Menyediakan berbagai pilihan mobil Toyota terbaik dengan proses pembelian cepat,
+      aman, dan terpercaya.
+    </p>
+
+    <a href="#produk" class="btn btn-red">
+      Explore Produk
+    </a>
+
+  </div>
+
+  <div class="about-img">
+    <img src="banner1.jpg">
+  </div>
+
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="produk">
+
+  <div class="section-title">
+
+    <h2>Produk Toyota</h2>
+
+    <p>
+      Pilih mobil Toyota terbaik untuk keluarga Anda
+    </p>
+
+  </div>
+
+  <div class="produk-grid">
+
+    <div class="card">
+
+      <img src="avanza.png">
+
+      <div class="card-content">
+
+        <h3>Avanza</h3>
+
+        <div class="price">
+          Rp 250.000.000
+        </div>
+
+        <p class="deskripsi-mobil">
+          Mobil keluarga nyaman,
+          hemat bahan bakar,
+          cocok untuk perjalanan harian.
+        </p>
+
+        <button onclick="beli('Avanza')">
+          Get Offer
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="innova.png">
+
+      <div class="card-content">
+
+        <h3>Innova</h3>
+
+        <div class="price">
+          Rp 350.000.000
+        </div>
+
+        <p class="deskripsi-mobil">
+          MPV premium Toyota
+          dengan interior luas dan elegan.
+        </p>
+
+        <button onclick="beli('Innova')">
+          Get Offer
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="raize.png">
+
+      <div class="card-content">
+
+        <h3>Raize</h3>
+
+        <div class="price">
+          Rp 280.000.000
+        </div>
+
+        <p class="deskripsi-mobil">
+          SUV sporty modern
+          dengan fitur digital canggih.
+        </p>
+
+        <button onclick="beli('Raize')">
+          Get Offer
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="fortuner.png">
+
+      <div class="card-content">
+
+        <h3>Fortuner</h3>
+
+        <div class="price">
+          Rp 550.000.000
+        </div>
+
+        <p class="deskripsi-mobil">
+          SUV premium gagah
+          dengan performa tangguh.
+        </p>
+
+        <button onclick="beli('Fortuner')">
+          Get Offer
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REVIEW -->
+<section id="review" class="review">
+
+  <div class="section-title">
+
+    <h2>Review Konsumen</h2>
+
+    <p>
+      Komentar pelanggan Astrido Toyota Bitung
+    </p>
+
+  </div>
+
+  <div class="review-grid">
+
+    <div class="review-card">
+
+      <img src="banner1.jpg">
+
+      <h3>Rizky Pratama</h3>
+
+      <div class="bintang">
+        ⭐⭐⭐⭐⭐
+      </div>
+
+      <p>
+        Pelayanan cepat dan sangat ramah.
+      </p>
+
+    </div>
+
+    <div class="review-card">
+
+      <img src="banner2.jpg">
+
+      <h3>Siti Rahma</h3>
+
+      <div class="bintang">
+        ⭐⭐⭐⭐⭐
+      </div>
+
+      <p>
+        Promo menarik dan sales responsif.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FORM REVIEW -->
+<section class="review-form-section">
+
+  <div class="section-title">
+
+    <h2>Tulis Review Anda</h2>
+
+  </div>
+
+  <form class="review-form" id="reviewForm">
+
+    <input
+      type="text"
+      id="nama"
+      placeholder="Masukkan Nama Anda"
+      required
+    >
+
+    <textarea
+      id="komentar"
+      placeholder="Tulis komentar Anda..."
+      required
+    ></textarea>
+
+    <button type="submit">
+      Kirim Review
+    </button>
+
+  </form>
+
+  <div class="review-grid" id="reviewContainer"></div>
+
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="galeri">
+
+  <div class="section-title">
+
+    <h2>Galeri Dealer</h2>
+
+  </div>
+
+  <div class="galeri-grid">
+
+    <img src="banner1.jpg">
+    <img src="banner2.jpg">
+    <img src="banner3.jpg">
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="kontak">
+
+  <div class="footer-container">
+
+    <div>
+      <h3>Kontak</h3>
+      <p>📞 0895327715278</p>
+      <p>📍 Bitung</p>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa" href="https://wa.me/62895327715278">
+  💬
+</a>
+
+<!-- SALES -->
+<a href="https://wa.me/62895327715278" class="sales-chat">
+
+  <img src="sales.png">
+
+  <div class="sales-text">
+    Tanya Safiri
+  </div>
+
+</a>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
